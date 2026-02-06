@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Reshika ❤️</title>
+
+<style>
+body {
+    text-align: center;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    margin-top: 30px;
+}
+
+#box {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 70%;
+    margin: auto;
+    box-shadow: 0px 0px 20px pink;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.poem {
+    font-size: 22px;
+    color: #c2185b;
+}
+
+img {
+    width: 220px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: darkred;
+}
+
+#message {
+    font-size: 18px;
+    color: blue;
+    margin-top: 10px;
+}
+</style>
+
+<script>
+
+let step = 1;
+
+function funnyNo() {
+
+    let noBtn = document.getElementById("noBtn");
+    let yesBtn = document.getElementById("yesBtn");
+    let msg = document.getElementById("message");
+
+    if(step == 1){
+        yesBtn.onclick = funnyNo;
+        noBtn.onclick = next;
+
+        yesBtn.innerHTML = "NO";
+        noBtn.innerHTML = "YES";
+
+        msg.innerHTML = "Nice try 😄 NO cannot escape!";
+    }
+
+    else if(step == 2){
+        yesBtn.innerHTML = "YES";
+        noBtn.innerHTML = "YES";
+
+        yesBtn.onclick = next;
+        noBtn.onclick = next;
+
+        yesBtn.style.background = "lightgreen";
+        noBtn.style.background = "lightgreen";
+
+        msg.innerHTML = "System update: Every option is YES now 😄";
+    }
+
+    else if(step == 3){
+        noBtn.style.transform = "scale(0.3)";
+        msg.innerHTML = "NO option getting shy 🙈";
+    }
+
+    else if(step == 4){
+        noBtn.style.opacity = "0";
+        msg.innerHTML = "NO option disappeared completely 😄";
+    }
+
+    else{
+        msg.innerHTML = "Reminder: NO is not an option 😉";
+    }
+}
+
+function next() {
+
+let content = document.getElementById("content");
+
+if(step == 1){
+content.innerHTML = `
+
+<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif">
+
+<p class="poem">
+Hey Reshika ji, a question so true,<br>
+Can I share my little world with you?<br>
+Through every smile and every fight,<br>
+Will you stand with me day and night?
+</p>
+
+<button id="yesBtn" onclick="next()">YES</button>
+<button id="noBtn" onclick="funnyNo()">NO</button>
+
+<p id="message"></p>
+`;
+}
+
+else if(step == 2){
+content.innerHTML = `
+
+<img src="https://media.giphy.com/media/l4FGpP4lxGGgK5CBW/giphy.gif">
+
+<p class="poem">
+Like phone needs charger to survive,<br>
+You keep my happiness alive 😄<br>
+Like momo needs spicy achar,<br>
+Will you be my shining star?
+</p>
+
+<button id="yesBtn" onclick="next()">YES</button>
+<button id="noBtn" onclick="funnyNo()">NO</button>
+
+<p id="message"></p>
+`;
+}
+
+else if(step == 3){
+content.innerHTML = `
+
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+
+<p class="poem">
+Like Instagram needs a perfect reel,<br>
+You are the joy I always feel 💖<br>
+Like code needs logic to run,<br>
+Will you be my only one?
+</p>
+
+<button id="yesBtn" onclick="next()">YES</button>
+<button id="noBtn" onclick="funnyNo()">NO</button>
+
+<p id="message"></p>
+`;
+}
+
+else if(step == 4){
+content.innerHTML = `
+
+<img src="https://media.giphy.com/media/26FLdmIp6wJr91JAI/giphy.gif">
+
+<p class="poem">
+If life was an exam to pass,<br>
+You would be my top class 🌹<br>
+If my heart had a best view,<br>
+It would always point to YOU!
+</p>
+
+<button id="yesBtn" onclick="next()">YES</button>
+<button id="noBtn" onclick="funnyNo()">NO</button>
+
+<p id="message"></p>
+`;
+}
+
+else{
+
+content.innerHTML = `
+
+<img src="https://media.giphy.com/media/5GoVLqeAOo6PK/giphy.gif">
+
+<h1>Final Question ❤️</h1>
+
+<p class="poem">
+Dear Reshika Uprety ji,<br><br>
+
+From Kabit to you with care,<br>
+A little love coded with flair.<br>
+My program runs only one line:<br>
+You in my heart for all time 😄
+</p>
+
+<p class="poem">
+Roses are red,<br>
+Instagram is blue,<br>
+My favorite notification<br>
+Is a message from YOU 💖
+</p>
+
+<h2>So finally I ask...</h2>
+
+<h1>Will You Be My Valentine? 🌹</h1>
+
+<button onclick="document.body.innerHTML='<h1>Best YES of my life 😍<br>- Kabit</h1>'">YES</button>
+
+<p style="color:red">NO is not an option 😄</p>
+
+<h3>- Kabit</h3>
+`;
+}
+
+step++;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div id="box">
+
+<h1>Special Surprise for Reshika Uprety ji 🌹</h1>
+
+<div id="content">
+
+<img src="https://media.giphy.com/media/26xBwdIuRJiAIqHwA/giphy.gif">
+
+<p class="poem">
+Hello Reshika ji 😄<br>
+I have some cute poetic questions for you...<br>
+Shall we begin?
+</p>
+
+<button id="yesBtn" onclick="next()">YES</button>
+<button id="noBtn" onclick="funnyNo()">NO</button>
+
+<p id="message"></p>
+
+</div>
+
+</div>
+
+</body>
+</html>
